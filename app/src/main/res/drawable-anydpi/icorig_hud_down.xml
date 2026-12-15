@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="34.0dip" android:width="104.0dip" android:viewportWidth="104.0" android:viewportHeight="34.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/icorig_grad_hud_down__0" android:pathData="M67.71,0L2,0C0.9,0 0,0.9 0,2V32C0,33.1 0.9,34 2,34H102C103.11,34 104,33.1 104,32V29.54C87.19,27.13 73.34,15.54 67.71,0Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" android:fillType="evenOdd" />
+</vector>

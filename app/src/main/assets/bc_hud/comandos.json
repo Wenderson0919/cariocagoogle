@@ -1,0 +1,316 @@
+{
+ "versao": 1,
+ "origem": "comandos de JOGADOR do servidor (bragarp_ajuda.inc + comandos do gamemode, 13/10); sem os de staff",
+ "categorias": [
+  {
+   "nome": "CARRO",
+   "itens": [
+    {
+     "cmd": "/meuscarros",
+     "desc": "chama o seu carro da garagem",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/trancar",
+     "desc": "tranca ou destranca o carro",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/estacionar",
+     "desc": "marca a vaga do seu carro",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/guardar",
+     "desc": "guarda o carro na garagem",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/carona",
+     "desc": "entrar de passageiro no carro",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/motor",
+     "desc": "liga ou desliga o motor",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/farol",
+     "desc": "acende ou apaga o farol",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/desvirar",
+     "desc": "desvira o carro capotado",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/abastecer",
+     "desc": "abastece no posto",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/vendercarro",
+     "desc": "vender um carro seu",
+     "modo": "preencher"
+    }
+   ]
+  },
+  {
+   "nome": "CASA",
+   "itens": [
+    {
+     "cmd": "/mochila",
+     "desc": "abre a sua mochila",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/inventario",
+     "desc": "seus itens",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/meuarmario",
+     "desc": "o armário da sua casa",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/guardaroupa",
+     "desc": "troca de roupa em casa",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/roupas",
+     "desc": "loja de roupas e skins",
+     "modo": "usar"
+    }
+   ]
+  },
+  {
+   "nome": "BANCO",
+   "itens": [
+    {
+     "cmd": "/saldo",
+     "desc": "quanto você tem no banco",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/pagar",
+     "desc": "pagar um jogador: /pagar ID valor",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/correio",
+     "desc": "pacotes esperando no Correio",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/pacotes",
+     "desc": "seus pacotes e prêmios",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/coins",
+     "desc": "suas Monarca Coins",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/loja",
+     "desc": "loja da cidade",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/caixas",
+     "desc": "caixas e prêmios",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/diaria",
+     "desc": "recompensa do dia",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/recompensas",
+     "desc": "suas recompensas",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/passe",
+     "desc": "Passe Monarca",
+     "modo": "usar"
+    }
+   ]
+  },
+  {
+   "nome": "EMPREGO",
+   "itens": [
+    {
+     "cmd": "/empresas",
+     "desc": "empresas e empregos da cidade",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/uber",
+     "desc": "chamar um motorista",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/mecanico",
+     "desc": "chamar um mecânico",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/samu",
+     "desc": "chamar o SAMU",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/guincho",
+     "desc": "chamar o guincho",
+     "modo": "usar"
+    }
+   ]
+  },
+  {
+   "nome": "CELULAR",
+   "itens": [
+    {
+     "cmd": "/celular",
+     "desc": "abre o celular",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/mapa",
+     "desc": "mapa e GPS",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/lugares",
+     "desc": "lugares da cidade",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/sms",
+     "desc": "mandar SMS: /sms ID texto",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/selfie",
+     "desc": "modo selfie",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/telefone",
+     "desc": "telefone",
+     "modo": "usar"
+    }
+   ]
+  },
+  {
+   "nome": "DOCUMENTOS",
+   "itens": [
+    {
+     "cmd": "/vincular",
+     "desc": "vincular o Discord: /vincular CODIGO",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/idioma",
+     "desc": "trocar idioma: pt, tr, es, en, id",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/discord",
+     "desc": "link do Discord da cidade",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/site",
+     "desc": "site da Monarca Launcher",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/presente",
+     "desc": "resgatar presente",
+     "modo": "usar"
+    }
+   ]
+  },
+  {
+   "nome": "EMOTES",
+   "itens": [
+    {
+     "cmd": "/dancar",
+     "desc": "dança (com número: /dancar 3)",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/emotes",
+     "desc": "lista de emotes",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/animacoes",
+     "desc": "todas as animações",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/pare",
+     "desc": "parar a animação",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/anim",
+     "desc": "animação livre: /anim biblioteca nome",
+     "modo": "preencher"
+    }
+   ]
+  },
+  {
+   "nome": "AJUDA",
+   "itens": [
+    {
+     "cmd": "/ajuda",
+     "desc": "ajuda da cidade",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/report",
+     "desc": "falar com a staff: /report texto",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/duvida",
+     "desc": "tirar uma dúvida: /duvida texto",
+     "modo": "preencher"
+    },
+    {
+     "cmd": "/tutorial",
+     "desc": "refazer o tutorial",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/faq",
+     "desc": "perguntas frequentes",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/sos",
+     "desc": "pedir socorro",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/menu",
+     "desc": "menu do jogador",
+     "modo": "usar"
+    },
+    {
+     "cmd": "/hud",
+     "desc": "ajustar a HUD",
+     "modo": "usar"
+    }
+   ]
+  }
+ ]
+}

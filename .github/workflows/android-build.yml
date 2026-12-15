@@ -1,0 +1,56 @@
+name: Compilar RioRise
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [carioca-companero]
+
+permissions:
+  contents: write
+
+env:
+  GRADLE_OPTS: -Dorg.gradle.daemon=false -Dorg.gradle.jvmargs=-Xmx4g
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Instalar SDK, NDK e CMake
+        run: |
+          "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-36" "build-tools;35.0.0" "ndk;26.2.11394342" "cmake;3.22.1"
+          yes | "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+
+      - name: Dar permissão ao Gradle Wrapper
+        run: chmod +x ./gradlew
+
+      - name: Configurar Firebase
+        env:
+          FIREBASE_JSON: ${{ secrets.CARIOCA_GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ -n "$FIREBASE_JSON" ]; then
+            printf '%s' "$FIREBASE_JSON" > app/google-services.json
+          else
+            echo "Secret CARIOCA_GOOGLE_SERVICES_JSON vazio, pulando."
+          fi
+
+      - name: Compilar APK Debug
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Guardar APK en Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APK=$(find app/build/outputs/apk/debug -name "*.apk" -type f -print -quit)
+          test -n "$APK"
+          cp "$APK" Carioca-Brasil-110-debug.apk
+          gh release create "carioca-test-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" Carioca-Brasil-110-debug.apk --target "$GITHUB_SHA" --title "Carioca Brasil 1.1.0 Test" --notes "Compilacion privada de prueba" --prerelease

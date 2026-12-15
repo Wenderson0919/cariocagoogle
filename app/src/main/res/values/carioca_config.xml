@@ -1,0 +1,10 @@
+<resources>
+    <string name="carioca_update_url" translatable="false">https://raw.githubusercontent.com/pdeykerjose-sudo/Carioca-Brasil-Updates/main/launcher_update.json</string>
+    <string name="carioca_firebase_app_id" translatable="false">1:348982286912:android:e6a581b3fce18b9852dda5</string>
+    <string name="carioca_firebase_api_key" translatable="false">AIzaSyAV3xSzZvKkVquqgPPi0ynlVsF68omZ-6g</string>
+    <string name="carioca_firebase_project_id" translatable="false">carioca-brasil</string>
+    <string name="carioca_google_web_client" translatable="false">348982286912-pg4d41hs4ru939f42qg9fsk79vjdhpu1.apps.googleusercontent.com</string>
+
+
+
+</resources>
